@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Issuer Dashboard</title>
+<h1>Student Dashboard</h1>
+
+<button onclick="logout()" style="float:right;margin:10px;">
+Logout
+</button>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Student Dashboard</h1>
+
+
+<!-- Student Profile -->
+<div class="section">
+
+<h2>Student Profile</h2>
+
+<input id="course" placeholder="Course">
+<input id="year" placeholder="Year">
+<input id="semester" placeholder="Semester">
+<input id="erp" placeholder="ERP ID">
+
+<button onclick="saveStudentProfile()">Save Profile</button>
+
+</div>
+
+
+<!-- Search Book -->
+<div class="section">
+
+<h2>Search Book</h2>
+
+<input id="searchBook" placeholder="Search by title or author" onkeyup="searchBooks()">
+
+<ul id="searchResults"></ul>
+
+</div>
+
+
+<!-- Issue Book -->
+<div class="section">
+
+<h2>Issue Book</h2>
+
+<input id="issueISBN" placeholder="Enter ISBN">
+
+<button onclick="issueBook()">Issue</button>
+
+</div>
+
+
+<!-- Borrowed Books -->
+<div class="section">
+
+<h2>Your Borrowed Books</h2>
+
+<ul id="borrowedList"></ul>
+
+</div>
+
+
+<!-- Firebase Scripts -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<script src="firebase.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
